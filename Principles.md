@@ -8,6 +8,11 @@
 
 * readability
     * use ES6 classes
+    * follow conventions across all components ie:
+        * attachedCallback() first
+        * render() near the bottom
+        * name your class CaXXXXElement
+        * etc
 
 * maintainability
     * use HTML imports
